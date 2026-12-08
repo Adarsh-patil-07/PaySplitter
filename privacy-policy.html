@@ -2,523 +2,1091 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <meta name="theme-color" content="#09090d">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <title>Privacy Policy - PaySplitter</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <title>Privacy Policy — PaySplitter</title>
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-dark: #09090d;
-      --card-bg: rgba(20, 20, 28, 0.82);
-      --card-border: rgba(139, 92, 246, 0.18);
-      --primary: #8b5cf6;
-      --primary-light: #a78bfa;
-      --accent: #38bdf8;
-      --accent-glow: rgba(56, 189, 248, 0.15);
-      --danger: #f43f5e;
-      --danger-bg: rgba(244, 63, 94, 0.08);
-      --danger-border: rgba(244, 63, 94, 0.28);
-      --text-main: #f8fafc;
-      --text-muted: #94a3b8;
-      --text-dim: #64748b;
-      --code-bg: rgba(139, 92, 246, 0.12);
+      color-scheme: light;
+      --bg-page: #ffffff;
+      --bg-subtle: #f8fafc;
+      --bg-muted: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --ink-primary: #0f172a;
+      --ink-body: #334155;
+      --ink-muted: #64748b;
+      --accent: #4f46e5;
+      --accent-hover: #4338ca;
+      --accent-soft: #eef2ff;
+      --accent-border: #c7d2fe;
+      --success: #059669;
+      --success-soft: #ecfdf5;
+      --danger: #dc2626;
+      --danger-hover: #b91c1c;
+      --danger-soft: #fef2f2;
+      --danger-border: #fecaca;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
     }
 
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+      overflow-x: clip;
     }
 
     body {
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: var(--bg-dark);
-      color: var(--text-main);
-      line-height: 1.62;
-      padding: 32px 18px 80px;
-      min-height: 100vh;
-      background-image: 
-        radial-gradient(circle at 10% 8%, rgba(139, 92, 246, 0.14) 0%, transparent 45%),
-        radial-gradient(circle at 90% 92%, rgba(56, 189, 248, 0.09) 0%, transparent 45%);
-      background-attachment: fixed;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--ink-body);
+      font-size: 16px;
+      line-height: 1.72;
+      overflow-x: clip;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
     }
 
-    .container {
-      max-width: 800px;
-      margin: 0 auto;
-      width: 100%;
+    /* Top Header Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
     }
 
-    /* Top Brand Navigation Pill */
-    .top-nav {
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 24px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 28px;
-      padding: 4px 2px;
+      gap: 16px;
     }
 
-    .app-brand {
+    .brand {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 10px;
       text-decoration: none;
+      color: var(--ink-primary);
     }
 
-    .brand-logo {
-      height: 38px;
-      width: auto;
-      max-width: 160px;
-      object-fit: contain;
+    .brand-icon {
+      width: 30px;
+      height: 30px;
       border-radius: 8px;
+      object-fit: cover;
+      border: 1px solid var(--border);
       display: block;
     }
-      -webkit-text-fill-color: transparent;
-    }
 
-    .verified-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 4px 10px;
-      border-radius: 9999px;
-      background: rgba(16, 185, 129, 0.12);
-      border: 1px solid rgba(16, 185, 129, 0.28);
-      color: #34d399;
-      font-size: 0.74rem;
-      font-weight: 600;
-      letter-spacing: 0.02em;
-      text-transform: uppercase;
-    }
-
-    .pulse-dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: #34d399;
-      box-shadow: 0 0 8px #34d399;
-    }
-
-    /* Header Section */
-    .header {
-      text-align: center;
-      margin-bottom: 36px;
-      padding: 0 4px;
-    }
-
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 5px 14px;
-      border-radius: 9999px;
-      background: rgba(139, 92, 246, 0.12);
-      border: 1px solid rgba(139, 92, 246, 0.32);
-      color: var(--primary-light);
-      font-size: 0.82rem;
-      font-weight: 600;
-      margin-bottom: 14px;
-    }
-
-    h1 {
-      font-size: clamp(1.85rem, 5.5vw, 2.5rem);
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      line-height: 1.2;
-      margin-bottom: 10px;
-      background: linear-gradient(135deg, #ffffff 0%, #cbd5e1 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    .effective-date {
-      color: var(--text-muted);
-      font-size: clamp(0.82rem, 2.4vw, 0.92rem);
-      font-weight: 500;
-    }
-
-    /* Cards */
-    .card {
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: 20px;
-      padding: 28px 24px;
-      margin-bottom: 20px;
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
-    }
-
-    h2 {
-      font-size: clamp(1.18rem, 3.8vw, 1.35rem);
+    .brand-name {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      font-size: 1rem;
       font-weight: 700;
-      color: #ffffff;
-      margin-bottom: 14px;
+      letter-spacing: -0.02em;
+      color: var(--ink-primary);
+    }
+
+    .brand-divider {
+      width: 1px;
+      height: 16px;
+      background: var(--border-strong);
+      margin: 0 2px;
+    }
+
+    .brand-section {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+
+    .topbar-actions {
       display: flex;
       align-items: center;
       gap: 10px;
-      line-height: 1.35;
     }
 
-    h2 svg {
-      color: var(--accent);
-      flex-shrink: 0;
-      width: 22px;
-      height: 22px;
+    .nav-link {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--ink-body);
+      text-decoration: none;
+      padding: 7px 12px;
+      border-radius: var(--radius-sm);
+      transition: background-color 0.15s ease, color 0.15s ease;
     }
 
-    p {
-      color: var(--text-muted);
-      font-size: clamp(0.92rem, 2.5vw, 0.98rem);
-      margin-bottom: 14px;
-      line-height: 1.65;
+    .nav-link:hover {
+      background: var(--bg-muted);
+      color: var(--ink-primary);
     }
 
-    p:last-child {
-      margin-bottom: 0;
-    }
-
-    ul {
-      list-style: none;
-      padding-left: 0;
-      margin-bottom: 14px;
-    }
-
-    li {
-      position: relative;
-      padding-left: 24px;
-      color: var(--text-muted);
-      font-size: clamp(0.89rem, 2.4vw, 0.95rem);
-      margin-bottom: 10px;
-      line-height: 1.6;
-    }
-
-    li::before {
-      content: "•";
-      position: absolute;
-      left: 8px;
-      color: var(--accent);
-      font-size: 1.25rem;
-      line-height: 1;
-      top: -1px;
-    }
-
-    strong {
-      color: var(--text-main);
-      font-weight: 600;
-    }
-
-    code {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      background: var(--code-bg);
-      border: 1px solid rgba(139, 92, 246, 0.25);
-      color: var(--primary-light);
-      padding: 2px 7px;
-      border-radius: 6px;
-      font-size: 0.88em;
-      word-break: break-all;
-    }
-
-    /* Highlight Callouts */
-    .highlight-box {
-      background: rgba(139, 92, 246, 0.08);
-      border-left: 4px solid var(--primary);
-      padding: 16px 18px;
-      border-radius: 0 12px 12px 0;
-      margin: 16px 0;
-    }
-
-    .highlight-box p {
-      font-size: clamp(0.88rem, 2.4vw, 0.94rem);
-      margin-bottom: 0;
-    }
-
-    /* Deletion Box */
-    .deletion-box {
-      background: var(--danger-bg);
-      border: 1px solid var(--danger-border);
-      padding: 22px 20px;
-      border-radius: 16px;
-      margin-top: 16px;
-    }
-
-    .deletion-box h3 {
-      color: #ffffff;
-      font-size: clamp(1.02rem, 3.2vw, 1.15rem);
-      margin-bottom: 12px;
-      font-weight: 700;
-    }
-
-    /* Buttons */
-    .btn {
+    .btn-outline {
       display: inline-flex;
       align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 13px 22px;
-      border-radius: 12px;
-      font-size: 0.94rem;
+      gap: 6px;
+      font-family: inherit;
+      font-size: 0.85rem;
       font-weight: 600;
-      text-decoration: none;
-      transition: all 0.2s ease;
+      color: var(--ink-primary);
+      background: var(--bg-page);
+      border: 1px solid var(--border-strong);
+      padding: 7px 13px;
+      border-radius: var(--radius-sm);
       cursor: pointer;
-      margin-top: 14px;
-      min-height: 48px;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
     }
 
-    .btn-danger {
-      background: var(--danger);
-      color: #ffffff;
-      border: none;
-      box-shadow: 0 4px 16px rgba(244, 63, 94, 0.3);
+    .btn-outline:hover {
+      background: var(--bg-subtle);
+      border-color: #94a3b8;
     }
 
-    .btn-danger:hover, .btn-danger:active {
-      opacity: 0.92;
-      transform: translateY(-1px);
+    /* Editorial Hero Band */
+    .hero {
+      background: var(--bg-subtle);
+      border-bottom: 1px solid var(--border);
+      padding: 48px 24px 40px;
+    }
+
+    .hero-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      color: var(--ink-primary);
+      margin-bottom: 14px;
+    }
+
+    .hero-lead {
+      font-size: clamp(1rem, 2vw, 1.125rem);
+      color: var(--ink-body);
+      max-width: 680px;
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 28px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 0.875rem;
+      color: var(--ink-muted);
+    }
+
+    .meta-row strong {
+      color: var(--ink-primary);
+      font-weight: 600;
+    }
+
+    /* Two-Column Legal Layout */
+    .layout {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 44px 24px 80px;
+      display: grid;
+      grid-template-columns: 240px minmax(0, 1fr);
+      gap: 56px;
+      align-items: start;
+    }
+
+    /* Sticky Sidebar TOC */
+    .toc {
+      position: sticky;
+      top: 84px;
+    }
+
+    .toc-title {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      margin-bottom: 12px;
+      padding-left: 12px;
+    }
+
+    .toc-list {
+      list-style: none;
+      border-left: 1px solid var(--border);
+    }
+
+    .toc-list a {
+      display: block;
+      padding: 6px 12px;
+      margin-left: -1px;
+      border-left: 2px solid transparent;
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      text-decoration: none;
+      line-height: 1.45;
+      transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .toc-list a:hover {
+      color: var(--ink-primary);
+    }
+
+    .toc-list a.active {
+      color: var(--accent);
+      border-left-color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* Mobile Jump Nav */
+    .mobile-toc {
+      display: none;
+      margin-bottom: 28px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+    }
+
+    .mobile-toc summary {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--ink-primary);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .mobile-toc summary::after {
+      content: "+";
+      font-size: 1.1rem;
+      color: var(--ink-muted);
+    }
+
+    .mobile-toc[open] summary::after {
+      content: "−";
+    }
+
+    .mobile-toc-links {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px 12px;
+    }
+
+    .mobile-toc-links a {
+      font-size: 0.85rem;
+      color: var(--ink-body);
+      text-decoration: none;
+      padding: 4px 0;
+    }
+
+    .mobile-toc-links a:hover {
+      color: var(--accent);
+    }
+
+    /* Main Content Prose */
+    .content {
+      min-width: 0;
+      width: 100%;
+      max-width: 760px;
+    }
+
+    /* At a Glance Summary */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 40px;
+    }
+
+    .summary-item {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px 16px;
+    }
+
+    .summary-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--success);
+      margin-bottom: 6px;
+    }
+
+    .summary-item p {
+      font-size: 0.865rem;
+      line-height: 1.5;
+      color: var(--ink-body);
+      margin: 0;
+    }
+
+    /* Legal Sections */
+    .policy-section {
+      padding-bottom: 36px;
+      margin-bottom: 36px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .policy-section:last-of-type {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .policy-section h2 {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink-primary);
+      margin-bottom: 14px;
+      line-height: 1.3;
+    }
+
+    .policy-section h3 {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+      margin: 22px 0 8px;
+    }
+
+    .policy-section p {
+      margin-bottom: 14px;
+      color: var(--ink-body);
+    }
+
+    .policy-section p:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-section strong {
+      color: var(--ink-primary);
+      font-weight: 600;
+    }
+
+    .policy-section ul {
+      padding-left: 20px;
+      margin: 10px 0 16px;
+    }
+
+    .policy-section li {
+      margin-bottom: 9px;
+      padding-left: 4px;
+      color: var(--ink-body);
+    }
+
+    .policy-section li::marker {
+      color: var(--accent);
     }
 
     a {
       color: var(--accent);
-      text-decoration: none;
-      transition: color 0.15s ease;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-color: var(--accent-border);
+      transition: color 0.15s ease, text-decoration-color 0.15s ease;
     }
 
-    a:hover, a:active {
-      text-decoration: underline;
-      color: #7dd3fc;
+    a:hover {
+      color: var(--accent-hover);
+      text-decoration-color: var(--accent-hover);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.86em;
+      background: var(--bg-muted);
+      border: 1px solid var(--border);
+      color: var(--ink-primary);
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+
+    /* Data Inventory Table */
+    .table-wrap {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 18px 0 20px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.9rem;
+    }
+
+    thead th {
+      background: var(--bg-subtle);
+      color: var(--ink-primary);
+      font-weight: 600;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    tbody td {
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      line-height: 1.55;
+      color: var(--ink-body);
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Callouts */
+    .callout {
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius-sm);
+      padding: 16px 18px;
+      margin: 18px 0;
+    }
+
+    .callout-title {
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--ink-primary);
+      margin-bottom: 4px;
+    }
+
+    .callout p {
+      font-size: 0.92rem;
+      margin: 0;
+      color: var(--ink-body);
+    }
+
+    /* Deletion Section */
+    .deletion-panel {
+      background: var(--danger-soft);
+      border: 1px solid var(--danger-border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      margin-top: 18px;
+    }
+
+    .deletion-options {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .option-card {
+      background: var(--bg-page);
+      border: 1px solid var(--danger-border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .option-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--danger);
+      margin-bottom: 6px;
+    }
+
+    .option-card h3 {
+      margin: 0 0 8px;
+      font-size: 1rem;
+    }
+
+    .option-card p {
+      font-size: 0.89rem;
+      line-height: 1.58;
+      margin: 0;
+    }
+
+    .btn-danger {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--danger);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.89rem;
+      font-weight: 600;
+      padding: 11px 16px;
+      border-radius: var(--radius-sm);
+      transition: background-color 0.15s ease;
+      margin-top: 4px;
+    }
+
+    .btn-danger:hover {
+      background: var(--danger-hover);
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .sla-note {
+      font-size: 0.82rem !important;
+      color: var(--ink-muted) !important;
+    }
+
+    /* Contact Card */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .contact-item {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+    }
+
+    .contact-label {
+      font-size: 0.76rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+      margin-bottom: 4px;
+    }
+
+    .contact-value {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--ink-primary);
+      word-break: break-word;
     }
 
     /* Footer */
     .footer {
-      text-align: center;
-      margin-top: 42px;
-      color: var(--text-dim);
-      font-size: clamp(0.82rem, 2.2vw, 0.88rem);
-      line-height: 1.6;
-      padding: 0 12px;
+      border-top: 1px solid var(--border);
+      background: var(--bg-subtle);
+      padding: 28px 24px;
     }
 
-    /* Responsive Mobile Breakpoint (< 640px) */
-    @media (max-width: 640px) {
-      body {
-        padding: 20px 14px 60px;
+    .footer-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .footer-links a {
+      color: var(--ink-muted);
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      color: var(--ink-primary);
+      text-decoration: underline;
+    }
+
+    /* Tablet & Mobile */
+    @media (max-width: 920px) {
+      .layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+        padding: 28px 20px 64px;
       }
 
-      .top-nav {
-        margin-bottom: 22px;
+      .content {
+        max-width: 100%;
       }
 
-      .brand-logo {
-        height: 32px;
-        max-width: 140px;
+      .toc {
+        display: none;
       }
 
-      .header {
-        margin-bottom: 26px;
+      .mobile-toc {
+        display: block;
       }
 
-      .card {
-        padding: 20px 16px;
-        border-radius: 16px;
-        margin-bottom: 16px;
+      .summary-grid,
+      .deletion-options,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .topbar-inner {
+        padding: 12px 16px;
       }
 
-      h2 {
-        gap: 8px;
-        margin-bottom: 12px;
+      .brand-divider,
+      .brand-section,
+      .nav-link {
+        display: none;
       }
 
-      h2 svg {
-        width: 20px;
-        height: 20px;
+      .hero {
+        padding: 32px 16px 28px;
       }
 
-      .highlight-box {
-        padding: 13px 14px;
-        margin: 14px 0;
-        border-radius: 0 10px 10px 0;
+      .layout {
+        padding: 24px 16px 56px;
       }
 
-      .deletion-box {
-        padding: 16px 14px;
-        border-radius: 14px;
+      .mobile-toc-links {
+        grid-template-columns: 1fr;
       }
 
-      .btn {
+      .deletion-panel {
+        padding: 18px 16px;
+      }
+
+      table {
+        font-size: 0.88rem;
+      }
+
+      thead {
+        display: none;
+      }
+
+      table,
+      tbody,
+      tr,
+      td {
+        display: block;
         width: 100%;
-        padding: 14px 16px;
-        font-size: 0.92rem;
       }
 
-      li {
-        padding-left: 20px;
-        margin-bottom: 8px;
+      tbody tr {
+        padding: 12px 14px;
+        border-bottom: 1px solid var(--border);
       }
 
-      li::before {
-        left: 6px;
+      tbody tr:last-child {
+        border-bottom: none;
+      }
+
+      tbody td {
+        padding: 2px 0;
+        border-bottom: none;
+      }
+
+      tbody td::before {
+        content: attr(data-label) ": ";
+        font-weight: 600;
+        color: var(--ink-muted);
+        font-size: 0.78rem;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+      }
+
+      tbody td:first-child::before {
+        display: none;
+      }
+
+      tbody td:first-child {
+        margin-bottom: 4px;
+        font-size: 0.94rem;
+      }
+
+      .footer {
+        padding: 24px 16px;
+      }
+    }
+
+    @media print {
+      .topbar,
+      .toc,
+      .mobile-toc,
+      .btn-danger {
+        display: none !important;
+      }
+
+      .hero {
+        background: #ffffff;
+        padding: 0 0 20px;
+      }
+
+      .layout {
+        display: block;
+        padding: 20px 0;
+      }
+
+      .content {
+        max-width: 100%;
       }
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <!-- Top Branding Bar -->
-    <div class="top-nav">
-      <div class="app-brand">
-        <img src="assets/icon-publish.png" alt="PaySplitter Logo" class="brand-logo" onerror="this.onerror=null; this.src='https://raw.githubusercontent.com/adarsh-patil-07/PaySplitter/main/assets/icon-publish.png';">
-      </div>
-      <div class="verified-tag">
-        <span class="pulse-dot"></span>
-        <span>Verified Policy</span>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand">
+        <img
+          src="assets/icon-publish.png"
+          alt="PaySplitter icon"
+          class="brand-icon"
+          onerror="if(this.dataset.fb==='1'){this.style.display='none';return;}this.dataset.fb='1';this.src='https://raw.githubusercontent.com/adarsh-patil-07/PaySplitter/main/assets/icon-publish.png';"
+        >
+        <span class="brand-name">PaySplitter</span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-section">Privacy Policy</span>
+      </a>
+      <div class="topbar-actions">
+        <a href="#delete-account" class="nav-link">Account Deletion</a>
+        <button type="button" class="btn-outline" onclick="window.print()">Print / Save PDF</button>
       </div>
     </div>
+  </header>
 
-    <!-- Header -->
-    <div class="header">
-      <div class="badge">Google Play Compliant</div>
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <span class="eyebrow">Legal &amp; Data Protection</span>
       <h1>Privacy Policy</h1>
-      <p class="effective-date">Last Updated: October 27, 2026 &bull; Effective Date: October 27, 2026</p>
-    </div>
-
-    <!-- 1. Overview -->
-    <div class="card">
-      <h2>
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
-        1. Overview &amp; Scope
-      </h2>
-      <p>
-        Welcome to <strong>PaySplitter</strong> (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;the app&rdquo;), developed by <strong>Adarsh Patil</strong>. PaySplitter is an expense tracking and shared bill settlement application designed to help friends, roommates, and travel groups split costs easily.
+      <p class="hero-lead">
+        This Privacy Policy explains how PaySplitter collects, uses, stores, and protects your information when you use the PaySplitter mobile and web application.
       </p>
-      <p>
-        This Privacy Policy explains how we collect, store, protect, and handle your information in accordance with <strong>Google Play Developer Policies</strong> and global data privacy standards.
-      </p>
-    </div>
-
-    <!-- 2. Data Collection -->
-    <div class="card">
-      <h2>
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
-        2. Information We Collect
-      </h2>
-      <p>We only collect data strictly necessary to provide expense splitting and account synchronization:</p>
-      <ul>
-        <li><strong>Account Information:</strong> When you register or sign in via Google Sign-In or email, we collect your display name, email address, and unique user identifier (Firebase UID).</li>
-        <li><strong>Profile Photos (Optional):</strong> If you choose to set an avatar, the selected image is stored to identify you within your expense groups.</li>
-        <li><strong>Expense &amp; Group Records:</strong> Group titles, expense amounts, categories, timestamps, split ratios, and member lists are stored so that balances sync across devices.</li>
-        <li><strong>UPI &amp; Payment Identifiers:</strong> Your Virtual Payment Address (UPI ID) may be stored if you provide it to facilitate peer-to-peer settlement deep-linking with other group members.</li>
-        <li><strong>Notifications &amp; Diagnostics:</strong> Device notification tokens and timestamps are processed to send bill reminders and settlement alerts.</li>
-      </ul>
-
-      <div class="highlight-box">
-        <p><strong>Note on Financial Data:</strong> PaySplitter <strong>NEVER</strong> collects, stores, or accesses your bank account numbers, passwords, PINs, debit/credit card numbers, or CVVs. Payments are completed externally via standard UPI intent handoff to your chosen banking app.</p>
+      <div class="meta-row">
+        <span><strong>Effective Date:</strong> October 27, 2026</span>
+        <span><strong>Last Updated:</strong> December 8, 2026</span>
+        <span><strong>Developer:</strong> Adarsh Patil</span>
       </div>
     </div>
+  </section>
 
-    <!-- 3. How We Use Data -->
-    <div class="card">
-      <h2>
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-        3. How We Use Your Data
-      </h2>
-      <ul>
-        <li>To synchronize group expenses, settlements, and member balances across devices.</li>
-        <li>To construct deep links (such as <code>upi://pay</code>) enabling fast peer-to-peer debt settlement.</li>
-        <li>To send in-app and local scheduled reminder notifications before trips or pending settlements.</li>
-        <li>To authenticate your identity and protect against unauthorized group modifications.</li>
+  <main class="layout">
+    <aside class="toc" aria-label="Table of contents">
+      <div class="toc-title">On this page</div>
+      <ul class="toc-list">
+        <li><a href="#overview">1. Overview &amp; Scope</a></li>
+        <li><a href="#collection">2. Information We Collect</a></li>
+        <li><a href="#usage">3. How We Use Your Data</a></li>
+        <li><a href="#third-party">4. Third-Party Services</a></li>
+        <li><a href="#delete-account">5. Account &amp; Data Deletion</a></li>
+        <li><a href="#security">6. Security &amp; Retention</a></li>
+        <li><a href="#rights">7. Your Privacy Rights</a></li>
+        <li><a href="#children">8. Children's Privacy</a></li>
+        <li><a href="#changes">9. Policy Updates</a></li>
+        <li><a href="#contact">10. Contact Us</a></li>
       </ul>
-      <p><strong>We do NOT sell, lease, or monetize your personal or financial data to advertising networks or data brokers.</strong></p>
-    </div>
+    </aside>
 
-    <!-- 4. Third Parties -->
-    <div class="card">
-      <h2>
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
-        4. Third-Party Services
-      </h2>
-      <p>PaySplitter integrates with industry-standard third-party providers:</p>
-      <ul>
-        <li><strong>Google Firebase Authentication:</strong> Used for secure user login and token management (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy Policy</a>).</li>
-        <li><strong>Google Cloud Firestore:</strong> Used for encrypted real-time cloud data storage (<a href="https://cloud.google.com/terms/cloud-privacy-notice" target="_blank" rel="noopener">Google Cloud Privacy Notice</a>).</li>
-        <li><strong>Google Sign-In:</strong> For 1-tap single sign-on (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>).</li>
-      </ul>
-    </div>
+    <article class="content">
+      <details class="mobile-toc">
+        <summary>Jump to section</summary>
+        <div class="mobile-toc-links">
+          <a href="#overview">1. Overview &amp; Scope</a>
+          <a href="#collection">2. Information We Collect</a>
+          <a href="#usage">3. How We Use Your Data</a>
+          <a href="#third-party">4. Third-Party Services</a>
+          <a href="#delete-account">5. Account &amp; Data Deletion</a>
+          <a href="#security">6. Security &amp; Retention</a>
+          <a href="#rights">7. Your Privacy Rights</a>
+          <a href="#children">8. Children's Privacy</a>
+          <a href="#changes">9. Policy Updates</a>
+          <a href="#contact">10. Contact Us</a>
+        </div>
+      </details>
 
-    <!-- 5. Account Deletion (Google Play Compliance) -->
-    <div class="card" id="delete-account">
-      <h2>
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path><line x1="10" y1="11" x2="10" y2="17"></line><line x1="14" y1="11" x2="14" y2="17"></line></svg>
-        5. Account &amp; Data Deletion
-      </h2>
-      <p>
-        In compliance with <strong>Google Play User Data and Account Deletion Policies</strong>, users have full control to permanently delete their account and associated personal data at any time.
-      </p>
+      <div class="summary-grid" aria-label="Privacy highlights">
+        <div class="summary-item">
+          <div class="summary-label">&#10003; No Ad Networks</div>
+          <p>We never sell, rent, or share your personal or expense data with advertisers or data brokers.</p>
+        </div>
+        <div class="summary-item">
+          <div class="summary-label">&#10003; No Bank Credentials</div>
+          <p>PaySplitter never collects card numbers, CVVs, banking passwords, or UPI PINs.</p>
+        </div>
+        <div class="summary-item">
+          <div class="summary-label">&#10003; Full User Control</div>
+          <p>Delete your account and personal records anytime inside the app or by email request.</p>
+        </div>
+      </div>
 
-      <div class="deletion-box">
-        <h3>How to Delete Your Account</h3>
-        
-        <p><strong>Option A: In-App Instant Deletion</strong></p>
+      <section class="policy-section" id="overview">
+        <h2>1. Overview &amp; Scope</h2>
         <p>
-          Open the PaySplitter mobile app &rarr; Open the <strong>Profile Drawer</strong> &rarr; Tap <strong>Privacy Policy</strong> &rarr; Tap <strong>Delete Account</strong> &rarr; Re-authenticate and confirm. Your user profile, personal data, and login credentials are permanently deleted from Firestore and Firebase Authentication immediately.
+          PaySplitter (&ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;) is developed and maintained by <strong>Adarsh Patil</strong>. PaySplitter helps friends, roommates, and travel groups record shared expenses, manage group pots, plan trip stops, and calculate peer-to-peer settlements.
+        </p>
+        <p>
+          This Privacy Policy applies to all users of the PaySplitter Android, iOS, and web applications, and describes our data practices in accordance with Google Play User Data policies and applicable data protection standards.
+        </p>
+      </section>
+
+      <section class="policy-section" id="collection">
+        <h2>2. Information We Collect</h2>
+        <p>We collect only the minimum information required to operate accounts, synchronize group balances, and enable settlements:</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th>Data Collected</th>
+                <th>Primary Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Category"><strong>Account Identity</strong></td>
+                <td data-label="Collected">Display name, email address, Firebase User ID (UID)</td>
+                <td data-label="Purpose">Authentication, group invites, and account sync</td>
+              </tr>
+              <tr>
+                <td data-label="Category"><strong>Profile Avatar</strong></td>
+                <td data-label="Collected">Selected avatar or optional profile photo</td>
+                <td data-label="Purpose">Visual identification inside shared trips and groups</td>
+              </tr>
+              <tr>
+                <td data-label="Category"><strong>Expense &amp; Trip Data</strong></td>
+                <td data-label="Collected">Group titles, amounts, dates, categories, split ratios, member lists, route stops</td>
+                <td data-label="Purpose">Real-time balance calculations and shared history</td>
+              </tr>
+              <tr>
+                <td data-label="Category"><strong>UPI Identifier (Optional)</strong></td>
+                <td data-label="Collected">Virtual Payment Address (UPI ID), if provided by you</td>
+                <td data-label="Purpose">Generating peer-to-peer <code>upi://pay</code> links</td>
+              </tr>
+              <tr>
+                <td data-label="Category"><strong>Notifications &amp; Logs</strong></td>
+                <td data-label="Collected">Device notification tokens and reminder timestamps</td>
+                <td data-label="Purpose">Bill reminders and settlement confirmation alerts</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout">
+          <div class="callout-title">Financial Privacy Notice</div>
+          <p>
+            PaySplitter <strong>never</strong> collects, accesses, or stores bank account numbers, debit/credit card numbers, CVVs, internet banking credentials, or UPI PINs. Actual transfers occur outside PaySplitter through standard UPI intent handoff to your chosen banking or UPI app.
+          </p>
+        </div>
+      </section>
+
+      <section class="policy-section" id="usage">
+        <h2>3. How We Use Your Data</h2>
+        <ul>
+          <li><strong>Expense &amp; Balance Synchronization:</strong> Keeping group ledgers, Digital Pot balances, and settlement statuses updated across members' devices.</li>
+          <li><strong>Peer-to-Peer Settlement Links:</strong> Constructing standard <code>upi://pay</code> deep links using group member amounts and optional UPI IDs.</li>
+          <li><strong>Alerts &amp; Reminders:</strong> Delivering scheduled trip notifications and payment verification reminders.</li>
+          <li><strong>Account Integrity &amp; Security:</strong> Verifying authentication state and enforcing group access permissions.</li>
+        </ul>
+        <p>
+          We do <strong>not</strong> use your expense records for behavioral advertising, credit scoring, or third-party data brokerage.
+        </p>
+      </section>
+
+      <section class="policy-section" id="third-party">
+        <h2>4. Third-Party Services &amp; Infrastructure</h2>
+        <p>PaySplitter relies on Google Cloud and Firebase infrastructure to authenticate users and store synced group data securely:</p>
+        <ul>
+          <li><strong>Google Firebase Authentication:</strong> Handles account login, session tokens, and passwordless/OAuth authentication (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy Information</a>).</li>
+          <li><strong>Google Cloud Firestore:</strong> Stores encrypted application and expense records in real time (<a href="https://cloud.google.com/terms/cloud-privacy-notice" target="_blank" rel="noopener noreferrer">Google Cloud Privacy Notice</a>).</li>
+          <li><strong>Google Sign-In:</strong> Enables optional single sign-on using your Google account (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>).</li>
+        </ul>
+        <p>
+          Depending on your region, data processed by Google Cloud infrastructure may be stored and replicated in encrypted data centers outside your local jurisdiction under Google's standard data protection safeguards.
+        </p>
+      </section>
+
+      <section class="policy-section" id="delete-account">
+        <h2>5. Account &amp; Data Deletion</h2>
+        <p>
+          You can permanently delete your PaySplitter account and personal profile records at any time using either method below.
         </p>
 
-        <p style="margin-top: 14px;"><strong>Option B: Web-Based Deletion Request (Without App Installed)</strong></p>
+        <div class="deletion-panel">
+          <div class="callout-title">Choose a Deletion Method</div>
+          <div class="deletion-options">
+            <div class="option-card">
+              <div>
+                <span class="option-tag">Option A &middot; Instant</span>
+                <h3>Delete Inside the App</h3>
+                <p>
+                  Open <strong>PaySplitter</strong> &rarr; open the <strong>Profile Drawer</strong> &rarr; select <strong>Privacy Policy</strong> &rarr; tap <strong>Delete Account</strong> &rarr; re-authenticate and confirm.
+                </p>
+              </div>
+              <p class="sla-note">Your authentication credentials and personal profile are erased immediately from Firebase.</p>
+            </div>
+
+            <div class="option-card">
+              <div>
+                <span class="option-tag">Option B &middot; Web / Email</span>
+                <h3>Request Deletion Without App</h3>
+                <p>
+                  If you uninstalled the app, email us from your registered address requesting account removal.
+                </p>
+              </div>
+              <div>
+                <a href="mailto:adaepublic01@gmail.com?subject=PaySplitter%20Account%20Deletion%20Request&body=Please%20permanently%20delete%20my%20PaySplitter%20account.%0A%0ARegistered%20Email%3A%20" class="btn-danger">
+                  Request Deletion via Email
+                </a>
+                <p class="sla-note" style="margin-top: 8px;">Verified requests are completed within <strong>7 business days</strong>.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="policy-section" id="security">
+        <h2>6. Security &amp; Data Retention</h2>
         <p>
-          If you no longer have access to the app, you can submit a manual deletion request by sending an email with your registered email address to our support team:
+          <strong>Encryption:</strong> All data transmitted between PaySplitter and Firebase / Google Cloud servers is protected with TLS / HTTPS encryption in transit and Google-managed encryption at rest. Strict Firestore security rules restrict group data access to authenticated participants.
         </p>
-        <a href="mailto:adaepublic01@gmail.com?subject=PaySplitter%20Account%20Deletion%20Request" class="btn btn-danger">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-          Request Account Deletion via Email
-        </a>
-        <p style="font-size: 0.86rem; color: var(--text-dim); margin-top: 10px;">
-          Deletion requests sent by email are verified and processed within <strong>7 business days</strong>. All associated personal profile records and authentication tokens will be permanently scrubbed.
+        <p>
+          <strong>Data Retention:</strong> We retain your account data while your account remains active. Upon account deletion, your user credentials, email, and profile records are permanently removed. Expense entries shared inside multi-member groups may be retained in anonymized form solely to preserve accurate balance math for remaining group members unless full group deletion is requested.
         </p>
+      </section>
+
+      <section class="policy-section" id="rights">
+        <h2>7. Your Privacy Rights &amp; Choices</h2>
+        <p>Depending on applicable law in your region, you have the right to:</p>
+        <ul>
+          <li><strong>Access &amp; Review:</strong> View your profile details, group records, and payment identifiers directly inside the app.</li>
+          <li><strong>Update or Correct:</strong> Edit your display name, avatar, UPI ID, or trip entries at any time.</li>
+          <li><strong>Notification Controls:</strong> Disable reminders or push notifications through in-app settings or your device's system preferences.</li>
+          <li><strong>Withdraw &amp; Delete:</strong> Request permanent deletion of your account and personal records as outlined in <a href="#delete-account">Section 5</a>.</li>
+        </ul>
+      </section>
+
+      <section class="policy-section" id="children">
+        <h2>8. Children's Privacy</h2>
+        <p>
+          PaySplitter is not intended for or directed at children under the age of 13 (or the minimum digital consent age required in your country). We do not knowingly collect personal information from children. If you believe a child has provided personal data through PaySplitter, please contact us so we can promptly remove the account and associated records.
+        </p>
+      </section>
+
+      <section class="policy-section" id="changes">
+        <h2>9. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect new features, legal requirements, or security improvements. When updates are made, we revise the <strong>Last Updated</strong> date at the top of this page and, for material changes, provide notice within the application.
+        </p>
+      </section>
+
+      <section class="policy-section" id="contact">
+        <h2>10. Contact Us</h2>
+        <p>
+          If you have questions about this Privacy Policy, data handling, or your privacy rights, please reach out directly:
+        </p>
+        <div class="contact-grid">
+          <div class="contact-item">
+            <div class="contact-label">Application</div>
+            <div class="contact-value">PaySplitter</div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">Developer</div>
+            <div class="contact-value">Adarsh Patil</div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">Support Email</div>
+            <div class="contact-value"><a href="mailto:adaepublic01@gmail.com">adaepublic01@gmail.com</a></div>
+          </div>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>&copy; 2026 PaySplitter &middot; Developed by Adarsh Patil. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="#top">Back to top</a>
+        <a href="#delete-account">Account Deletion</a>
+        <a href="mailto:adaepublic01@gmail.com">Contact Support</a>
       </div>
     </div>
+  </footer>
 
-    <!-- 6. Data Retention & Security -->
-    <div class="card">
-      <h2>
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
-        6. Security &amp; Data Retention
-      </h2>
-      <p>
-        <strong>Encryption in Transit:</strong> All communications between the PaySplitter application and cloud servers utilize TLS 1.3 / HTTPS encryption.
-      </p>
-      <p>
-        <strong>Retention Policy:</strong> We retain your expense data for as long as your account remains active. When you delete your account, your user credentials and profile records are erased. Anonymized expense entries inside shared groups may be retained solely to maintain historical balance calculations for remaining group participants unless specifically requested.
-      </p>
-    </div>
+  <script>
+    (function () {
+      const links = Array.from(document.querySelectorAll('.toc-list a'));
+      const sections = links
+        .map((a) => document.querySelector(a.getAttribute('href')))
+        .filter(Boolean);
 
-    <!-- 7. Contact Info -->
-    <div class="card">
-      <h2>
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-        7. Contact Us &amp; Data Protection
-      </h2>
-      <p>
-        If you have any questions about this Privacy Policy, your rights, or data handling practices, please contact us at:
-      </p>
-      <p>
-        <strong>Developer:</strong> Adarsh Patil<br>
-        <strong>Email:</strong> <a href="mailto:adaepublic01@gmail.com">adaepublic01@gmail.com</a><br>
-        <strong>App:</strong> PaySplitter
-      </p>
-    </div>
+      if (!('IntersectionObserver' in window) || !sections.length) return;
 
-    <!-- Footer -->
-    <div class="footer">
-      <img src="assets/icon-publish.png" alt="PaySplitter" style="height: 24px; opacity: 0.8; margin-bottom: 8px; display: inline-block;" onerror="this.style.display='none';">
-      <div>&copy; 2026 PaySplitter &bull; Developed by Adarsh Patil &bull; All Rights Reserved.</div>
-    </div>
-  </div>
+      const setActive = (id) => {
+        links.forEach((a) => {
+          a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+        });
+      };
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          for (const entry of entries) {
+            if (entry.isIntersecting) {
+              setActive(entry.target.id);
+            }
+          }
+        },
+        { rootMargin: '-18% 0px -70% 0px' }
+      );
+
+      sections.forEach((sec) => observer.observe(sec));
+    })();
+  </script>
 </body>
 </html>
