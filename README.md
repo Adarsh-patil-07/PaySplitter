@@ -16,10 +16,24 @@
       <img src="https://img.shields.io/badge/Open_Web_App-iPhone_%26_Desktop-111827?style=for-the-badge&logo=apple&logoColor=white" alt="Open Web App for iPhone" />
     </a>
   </p>
+
+  <p>
+    <a href="#about-paysplitter">About</a> &middot;
+    <a href="#why-paysplitter">Why PaySplitter</a> &middot;
+    <a href="#how-it-works">How It Works</a> &middot;
+    <a href="#app-screens">App Screens</a> &middot;
+    <a href="#all-features">Features</a> &middot;
+    <a href="#privacy--data-security">Privacy</a> &middot;
+    <a href="#availability">Download</a>
+  </p>
 </div>
 
 <p align="center">
-  <img src="./assets/Pay-Splitter-Banner.PNG" alt="PaySplitter App Preview" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/Pay-Splitter-Banner-Dark.PNG" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/Pay-Splitter-Banner.PNG" />
+    <img src="./assets/Pay-Splitter-Banner.PNG" alt="PaySplitter App Preview" width="100%" />
+  </picture>
 </p>
 
 ---
@@ -28,87 +42,87 @@
 
 **PaySplitter** is a group expense management and settlement app designed for trips, treks, roommates, and shared events. Instead of juggling chat messages, spreadsheets, and payment apps, every member logs expenses in one shared workspace while PaySplitter handles the math, tracks trip spending in real time, and guides the group through verified UPI payouts.
 
-PaySplitter is **proprietary software** (not open source). This repository hosts the official product overview and documentation.
+> **Proprietary Product Notice:** PaySplitter is closed-source proprietary software. This repository serves as the official product overview and documentation hub.
 
 ---
 
 ## Why PaySplitter?
 
-Splitting money with a group usually breaks down in the same few places. PaySplitter solves each one directly:
+Splitting money in a group usually breaks down at the exact same points. PaySplitter is built to eliminate each one:
 
-| Common Problem | How PaySplitter Solves It |
+| Everyday Problem | How PaySplitter Solves It |
 | :--- | :--- |
-| **Messy back-and-forth math** | Automatically simplifies debts so everyone settles up in the fewest possible payments. |
-| **"I already sent it" confusion** | Uses a two-way verification handshake — balances only close after the receiver confirms receipt. |
-| **Delayed or disputed transfers** | A built-in **Not Received** flag highlights unconfirmed payments without altering group totals. |
+| **Messy back-and-forth math** | Automatically simplifies debts so everyone settles in the fewest possible transfers. |
+| **"I already sent it" confusion** | Uses a two-way verification handshake — balances only close once the receiver confirms receipt. |
+| **Delayed or disputed payments** | A built-in **Not Received** safeguard flags unconfirmed payouts for mutual review without breaking totals. |
 | **Scattered trip plans &amp; budgets** | Combines a shared **Digital Pot**, category analytics, and an interactive **Route Map** inside each trip. |
-| **No signal while travelling** | Works completely offline; all expenses and settlements sync automatically when connectivity returns. |
-| **Cluttered, ad-heavy trackers** | Clean, distraction-free experience with zero third-party ads or tracking scripts. |
+| **Poor signal while travelling** | Works completely offline; logged expenses and updates sync automatically when reconnected. |
+| **Cluttered, ad-heavy finance apps** | Clean, distraction-free interface with zero third-party ads or tracking scripts. |
 
----
-
-## Who It Is For
-
-* **Group Trips &amp; Road Trips** — Manage shared fuel, stays, food, trekking gear, and route stops together.
-* **Roommates &amp; Flatmates** — Track monthly rent, utilities, groceries, and recurring household bills.
-* **Friends &amp; Events** — Split dinners, parties, outings, and weekend plans without awkward follow-ups.
-* **Shared Pool Budgets** — Collect contributions upfront into a **Digital Pot** and track every rupee spent from it.
+### Who It Is For
+* **Trips &amp; Road Trips** — Manage fuel, stays, food, trekking gear, pooled cash (**Digital Pot**), and route stops together.
+* **Roommates &amp; Flatmates** — Track monthly rent, utilities, groceries, and recurring shared expenses.
+* **Friends &amp; Events** — Split dinners, outings, and weekend plans with clear settlement proof.
 
 ---
 
 ## How It Works
 
-1. **Create or Join a Group** — Start a trip or shared group, then invite members using a shareable link, 6-digit group code, or email.
-2. **Log Expenses** — Add bills with categories, payer, date, and split rules (equal, exact amount, percentage, custom shares, or member exclusions). You can also pay directly from the group's **Digital Pot**.
-3. **Track Balances, Analytics &amp; Route** — View who owes whom, individual contributions, personal spending breakdowns, and live route stops with distances and ETAs.
-4. **Settle via Verified UPI** —
-   * **Pay:** Tap **Pay Now** to open Google Pay, PhonePe, Paytm, or BHIM with the recipient's UPI ID, amount, and note pre-filled — or generate a scannable UPI QR code.
-   * **Mark as Paid:** The sender notifies the group that the payment has been sent.
-   * **Confirm or Dispute:** The receiver checks their bank account and taps **Confirm Received** to permanently close the debt, or **Not Received** to flag it for mutual review.
-5. **Audit &amp; Export** — Check completed transactions anytime in **Paid Status**, or export a formatted PDF report offline.
+<p align="center">
+  <img src="./assets/Pay-Splitter-Flow.png" alt="Two-Way Verified UPI Settlement Flow" width="100%" />
+</p>
+
+1. **Create or Join a Group** — Start a trip or shared ledger and invite friends via share link, 6-digit group code, or email.
+2. **Log Bills &amp; Fund the Digital Pot** — Add expenses split equally, by exact amounts, percentages, custom shares, or member exclusions — or spend directly from the group's pooled **Digital Pot**.
+3. **Track Balances, Analytics &amp; Route** — View who owes whom, individual contributions, personal spend breakdowns, and route stops with distances and ETAs.
+4. **Settle via Verified UPI** — Pay in one tap through Google Pay, PhonePe, Paytm, BHIM, or QR voucher, mark as paid, and close the balance after the receiver taps **Confirm Received**.
+5. **Audit &amp; Export** — Review verified payouts anytime in **Paid Status** or export an organized PDF report offline.
 
 ---
 
-## Key Features
+## App Screens
 
-### Splitting &amp; Balances
-* **Smart Debt Simplification** — Minimizes the total number of transfers needed to settle a group.
-* **Flexible Split Modes** — Split equally, by exact amounts, by percentages, by custom shares, or exclude specific members from any bill.
-* **Digital Pot** — Track pooled upfront contributions alongside expenses funded from the pot.
-* **Categories, Search &amp; Filters** — Tag expenses (*Food, Travel, Stay, Shopping, Fuel, Entertainment*) and filter history by date or member.
-* **Custom Member Profiles** — Configure names, avatars, and default UPI IDs for each member.
+<p align="center">
+  <img src="./assets/Pay-Splitter-Showcase.png" alt="PaySplitter Screens: Smart Balances, Verified UPI, Route Map, Shared Groups" width="100%" />
+</p>
 
-### Verified UPI Settlements &amp; Records
-* **1-Tap Direct UPI** — Launches Google Pay, PhonePe, Paytm, or BHIM with payment details pre-filled.
-* **Dynamic UPI QR Vouchers** — Generate high-resolution QR codes for in-person scanning or save them to your gallery.
-* **Two-Way Dual Verification** — Prevents false closures by requiring recipient confirmation before settling a balance.
-* **Dispute Safeguard** — Flags unreceived or delayed payments in red without corrupting the group ledger.
-* **Permanent Settlement Ledger** — Full audit trail in **Paid Status** with payment IDs (`Pay #1`, `Pay #2`), timestamps, members, and amounts.
+---
 
-### Trip Planning, Insights &amp; Sync
-* **Interactive Route Map** — Add stops, view total distance and estimated travel time, reverse routes, and track live journeys.
-* **Spend Analytics** — Personal spending breakdown, top spender, top category, largest expense, and category split visualization.
-* **Real-Time Cloud Sync** — Powered by Google Sign-In and Firebase so updates appear across devices immediately.
-* **1-Link &amp; Code Group Sharing** — Invite friends via share link, 6-digit code, or email.
-* **Actionable Push Notifications** — Instant in-app alerts for new expenses, sent payments, verification reminders, and confirmations.
-* **Offline Mode** — Add expenses, view balances, and export PDFs without internet; syncs automatically when reconnected.
-* **Multi-Currency Support** — Switch between currencies (`INR ₹`, `USD $`, `EUR €`, `GBP £`, `AED د.إ`, `JPY ¥`, and more) directly from the dashboard.
-* **1-Click Offline PDF Reports** — Generate printable trip statements containing totals, member shares, itemized bills, and verified receipts.
+## All Features
+
+### Core Highlights
+* **Smart Debt Simplification** — Minimizes total group transactions while keeping individual balances exact.
+* **Two-Way Dual-Verified UPI** — One-tap **Pay Now** links + dynamic QR vouchers paired with **Confirm Received** / **Not Received** verification.
+* **Interactive Trip Route Map** — Multi-stop route planning with total distance, estimated travel time, reverse routing, and live journey tracking.
+* **Spend Analytics &amp; Digital Pot** — Personal spending shares, top spender/category insights, category splits, and pooled group funds.
+
+<details>
+<summary><strong>Explore Complete Feature Breakdown (16 Capabilities)</strong></summary>
+
+<br />
+
+| Category | Capabilities |
+| :--- | :--- |
+| **Splitting &amp; Balances** | Smart debt simplification · Equal, exact, percentage, custom share &amp; exclusion splits · Shared **Digital Pot** tracking · Categories (*Food, Travel, Stay, Shopping, Fuel, Entertainment*), search &amp; filters · Custom member profiles, avatars &amp; default UPI IDs |
+| **UPI &amp; Audit Ledger** | 1-tap direct **Google Pay, PhonePe, Paytm &amp; BHIM** launch · Dynamic high-res UPI QR codes &amp; gallery save · Dual-verification (**Mark as Paid** → **Confirm Received**) · **Not Received** dispute flag · Permanent **Paid Status** ledger (`Pay #1`, `Pay #2`, timestamps) |
+| **Sync, Travel &amp; Export** | Interactive Route Map &amp; live trip tracking · Real-time Firebase sync with Google Sign-In · 1-link &amp; 6-digit group code invites · Actionable in-app alerts · Offline mode with automatic resync · Multi-currency engine (`₹`, `$`, `€`, `£`, `د.إ`, `¥`, etc.) · 1-click offline PDF statement export |
+
+</details>
 
 ---
 
 ## Privacy &amp; Data Security
 
-* **Private Group Data:** Expense records and settlement statuses are strictly scoped to each group's members.
-* **Authenticated Access:** Secured with Google Sign-In and Firebase Authentication.
-* **Zero Ads &amp; Zero Trackers:** No third-party ad networks, popups, or invasive analytics scripts.
-* **Client-Side Exports:** PDF reports and UPI QR codes are generated directly on your device.
+* **Private Group Scope:** Expense records, member profiles, and settlement proofs stay strictly within each group.
+* **Authenticated Accounts:** Protected with Google Sign-In and Firebase Authentication.
+* **Zero Ads &amp; Zero Trackers:** No ad SDKs, third-party popups, or tracking scripts.
+* **On-Device Generation:** PDF trip statements and UPI QR codes are generated locally on your device.
 
 ---
 
 ## Availability
 
-| Platform | Access | Notes |
+| Platform | Link | Notes |
 | :--- | :--- | :--- |
 | **Android** | [Download on Google Play](https://play.google.com/store/apps/details?id=com.adarsh.paysplitter) | Native Android app |
 | **iPhone &amp; Web** | [Open Web App](https://paysplitter-ai.netlify.app/) | Runs in Safari / desktop browsers; on iPhone, tap **Share → Add to Home Screen** for an app-like experience |
@@ -120,7 +134,7 @@ Splitting money with a group usually breaks down in the same few places. PaySpli
 * **Application Layer:** HTML5, CSS3, Vanilla JavaScript (ES6+)
 * **Mobile Packaging:** Capacitor (Android release builds)
 * **Cloud &amp; Identity:** Firebase Authentication (Google Sign-In) &amp; Cloud Database
-* **Maps, Charts &amp; Exports:** Interactive mapping, client-side PDF synthesis, and vector QR generation
+* **Mapping, Analytics &amp; Exports:** Interactive route mapping, spend visualizations, client-side PDF synthesis, and vector QR rendering
 
 ---
 
