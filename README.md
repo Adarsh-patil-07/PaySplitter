@@ -1,8 +1,6 @@
 <div align="center">
   <img src="./assets/icon-publish.png" width="112" alt="PaySplitter Logo" />
-
   <h1>PaySplitter</h1>
-
   <p>
     <strong>Group Expense Splitting & Verified UPI Settlements</strong><br />
     Track trip budgets, split shared bills, and close balances with two-way payment confirmation.
