@@ -809,7 +809,7 @@
       </p>
       <div class="meta-row">
         <span><strong>Effective Date:</strong> October 27, 2026</span>
-        <span><strong>Last Updated:</strong> December 8, 2026</span>
+        <span><strong>Last Updated:</strong> December 26, 2026</span>
         <span><strong>Developer:</strong> Adarsh Patil</span>
       </div>
     </div>
@@ -821,14 +821,15 @@
       <ul class="toc-list">
         <li><a href="#overview">1. Overview &amp; Scope</a></li>
         <li><a href="#collection">2. Information We Collect</a></li>
-        <li><a href="#usage">3. How We Use Your Data</a></li>
-        <li><a href="#third-party">4. Third-Party Services</a></li>
-        <li><a href="#delete-account">5. Account &amp; Data Deletion</a></li>
-        <li><a href="#security">6. Security &amp; Retention</a></li>
-        <li><a href="#rights">7. Your Privacy Rights</a></li>
-        <li><a href="#children">8. Children's Privacy</a></li>
-        <li><a href="#changes">9. Policy Updates</a></li>
-        <li><a href="#contact">10. Contact Us</a></li>
+        <li><a href="#smart-expenses">3. Smart Expenses &amp; Notification Access</a></li>
+        <li><a href="#usage">4. How We Use Your Data</a></li>
+        <li><a href="#third-party">5. Third-Party Services</a></li>
+        <li><a href="#delete-account">6. Account &amp; Data Deletion</a></li>
+        <li><a href="#security">7. Security &amp; Retention</a></li>
+        <li><a href="#rights">8. Your Privacy Rights</a></li>
+        <li><a href="#children">9. Children's Privacy</a></li>
+        <li><a href="#changes">10. Policy Updates</a></li>
+        <li><a href="#contact">11. Contact Us</a></li>
       </ul>
     </aside>
 
@@ -838,14 +839,15 @@
         <div class="mobile-toc-links">
           <a href="#overview">1. Overview &amp; Scope</a>
           <a href="#collection">2. Information We Collect</a>
-          <a href="#usage">3. How We Use Your Data</a>
-          <a href="#third-party">4. Third-Party Services</a>
-          <a href="#delete-account">5. Account &amp; Data Deletion</a>
-          <a href="#security">6. Security &amp; Retention</a>
-          <a href="#rights">7. Your Privacy Rights</a>
-          <a href="#children">8. Children's Privacy</a>
-          <a href="#changes">9. Policy Updates</a>
-          <a href="#contact">10. Contact Us</a>
+          <a href="#smart-expenses">3. Smart Expenses &amp; Notification Access</a>
+          <a href="#usage">4. How We Use Your Data</a>
+          <a href="#third-party">5. Third-Party Services</a>
+          <a href="#delete-account">6. Account &amp; Data Deletion</a>
+          <a href="#security">7. Security &amp; Retention</a>
+          <a href="#rights">8. Your Privacy Rights</a>
+          <a href="#children">9. Children's Privacy</a>
+          <a href="#changes">10. Policy Updates</a>
+          <a href="#contact">11. Contact Us</a>
         </div>
       </details>
 
@@ -925,8 +927,22 @@
         </div>
       </section>
 
+      <section class="policy-section" id="smart-expenses">
+        <h2>3. Smart Expenses &amp; Android Notification Access</h2>
+        <p>
+          On supported Android devices, you may optionally enable <strong>Smart Expenses</strong> for a single selected group at a time. Smart Expenses uses Android's standard Notification Listener Access solely to help you log outgoing payment notifications faster.
+        </p>
+        <ul>
+          <li><strong>Local On-Device Processing Only:</strong> All notification filtering and deterministic rule-based parsing run strictly locally on your device without AI or external parsing APIs.</li>
+          <li><strong>Strict Source Filtering:</strong> Although Android notification access can expose notifications from other applications, PaySplitter inspects only newly posted notifications from supported payment, banking, and SMS apps when Smart Expenses is active, and immediately discards unrelated messages.</li>
+          <li><strong>No Raw Uploads or Sensitive Storage:</strong> PaySplitter never uploads raw notifications or SMS messages to our servers and never stores OTPs, full bank account numbers, card numbers, or unrelated notification content.</li>
+          <li><strong>Private Until Confirmed:</strong> Pending detected payments stay private on your device for a limited retention period and are shared with group members only after you explicitly tap <strong>Save Expense</strong>.</li>
+          <li><strong>Full Control:</strong> You can disable Smart Expenses, clear pending detections, or revoke Android notification access in system settings at any time. Logging out clears local Smart Expenses state and pending items.</li>
+        </ul>
+      </section>
+
       <section class="policy-section" id="usage">
-        <h2>3. How We Use Your Data</h2>
+        <h2>4. How We Use Your Data</h2>
         <ul>
           <li><strong>Expense &amp; Balance Synchronization:</strong> Keeping group ledgers, Digital Pot balances, and settlement statuses updated across members' devices.</li>
           <li><strong>Peer-to-Peer Settlement Links:</strong> Constructing standard <code>upi://pay</code> deep links using group member amounts and optional UPI IDs.</li>
@@ -939,7 +955,7 @@
       </section>
 
       <section class="policy-section" id="third-party">
-        <h2>4. Third-Party Services &amp; Infrastructure</h2>
+        <h2>5. Third-Party Services &amp; Infrastructure</h2>
         <p>PaySplitter relies on Google Cloud and Firebase infrastructure to authenticate users and store synced group data securely:</p>
         <ul>
           <li><strong>Google Firebase Authentication:</strong> Handles account login, session tokens, and passwordless/OAuth authentication (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy Information</a>).</li>
@@ -952,7 +968,7 @@
       </section>
 
       <section class="policy-section" id="delete-account">
-        <h2>5. Account &amp; Data Deletion</h2>
+        <h2>6. Account &amp; Data Deletion</h2>
         <p>
           You can permanently delete your PaySplitter account and personal profile records at any time using either method below.
         </p>
@@ -991,7 +1007,7 @@
       </section>
 
       <section class="policy-section" id="security">
-        <h2>6. Security &amp; Data Retention</h2>
+        <h2>7. Security &amp; Data Retention</h2>
         <p>
           <strong>Encryption:</strong> All data transmitted between PaySplitter and Firebase / Google Cloud servers is protected with TLS / HTTPS encryption in transit and Google-managed encryption at rest. Strict Firestore security rules restrict group data access to authenticated participants.
         </p>
@@ -1001,32 +1017,32 @@
       </section>
 
       <section class="policy-section" id="rights">
-        <h2>7. Your Privacy Rights &amp; Choices</h2>
+        <h2>8. Your Privacy Rights &amp; Choices</h2>
         <p>Depending on applicable law in your region, you have the right to:</p>
         <ul>
           <li><strong>Access &amp; Review:</strong> View your profile details, group records, and payment identifiers directly inside the app.</li>
           <li><strong>Update or Correct:</strong> Edit your display name, avatar, UPI ID, or trip entries at any time.</li>
           <li><strong>Notification Controls:</strong> Disable reminders or push notifications through in-app settings or your device's system preferences.</li>
-          <li><strong>Withdraw &amp; Delete:</strong> Request permanent deletion of your account and personal records as outlined in <a href="#delete-account">Section 5</a>.</li>
+          <li><strong>Withdraw &amp; Delete:</strong> Request permanent deletion of your account and personal records as outlined in <a href="#delete-account">Section 6</a>.</li>
         </ul>
       </section>
 
       <section class="policy-section" id="children">
-        <h2>8. Children's Privacy</h2>
+        <h2>9. Children's Privacy</h2>
         <p>
           PaySplitter is not intended for or directed at children under the age of 13 (or the minimum digital consent age required in your country). We do not knowingly collect personal information from children. If you believe a child has provided personal data through PaySplitter, please contact us so we can promptly remove the account and associated records.
         </p>
       </section>
 
       <section class="policy-section" id="changes">
-        <h2>9. Changes to This Privacy Policy</h2>
+        <h2>10. Changes to This Privacy Policy</h2>
         <p>
           We may update this Privacy Policy from time to time to reflect new features, legal requirements, or security improvements. When updates are made, we revise the <strong>Last Updated</strong> date at the top of this page and, for material changes, provide notice within the application.
         </p>
       </section>
 
       <section class="policy-section" id="contact">
-        <h2>10. Contact Us</h2>
+        <h2>11. Contact Us</h2>
         <p>
           If you have questions about this Privacy Policy, data handling, or your privacy rights, please reach out directly:
         </p>
