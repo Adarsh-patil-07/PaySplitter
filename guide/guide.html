@@ -34,8 +34,8 @@ h1 span{background:linear-gradient(100deg,#6244ef,#ab60ec);background-clip:text;
 .cta:hover,.open:hover{transform:translateY(-2px)}
 .visual{display:grid;place-items:center;position:relative;height:474px;isolation:isolate}
 .visual:before{content:"";position:absolute;width:720px;aspect-ratio:1;background:repeating-radial-gradient(circle,transparent 0 55px,#ffffff75 56px,transparent 57px);mask-image:radial-gradient(black 45%,transparent 71%);z-index:-1;pointer-events:none}
-.phone{height:100%;aspect-ratio:143/290;overflow:hidden;border-radius:13% / 6.5%;position:relative;box-shadow:0 32px 46px -14px #2e16637a;background:black;transform:rotate(5deg)}
-.phone video{position:absolute;width:133%;left:-16.5%;top:-8.3%;pointer-events:none}
+.visual .phone{height:100%;aspect-ratio:1215/2526;overflow:hidden;border-radius:13% / 6.5%;position:relative;box-shadow:0 0 0 3px #17171e,0 0 0 5px #454552,0 32px 46px -14px #2e16637a;background:black;transform:rotate(5deg)}
+.visual .phone img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain}
 .chip{position:absolute;border:1px solid #fff9;background:#fffffff5;color:#1c1934;border-radius:17px;padding:13px 17px;gap:12px;box-shadow:0 14px 34px #422b8426;font-weight:650;line-height:1.35;letter-spacing:-.3px}
 .chip small{display:block;font-size:12px;font-weight:500;color:#696581;letter-spacing:0;margin-bottom:2px}
 .chip svg{width:38px;height:38px;padding:8px;border-radius:12px;background:#ede7ff;color:#7645ef}
@@ -78,7 +78,7 @@ header{height:68px}nav{gap:15px}nav>a:not(.open){display:none}.open{padding:8px 
 <h1>Split expenses.<br><span>Stay in sync.</span></h1>
 <p>Learn how to create a group, split bills with friends and settle up in PaySplitter.</p>
 <div class="actions"><button class="cta" id="watch"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M6 4L20 12L6 20Z"/></svg>Watch demo <small>1:05</small></button><button class="cta alt" id="tryIt">Try it yourself <span>→</span></button></div></div>
-<div class="visual"><button class="phone" aria-label="Play PaySplitter demo"><video muted playsinline preload="auto" src="assets/Demo-Video.mp4#t=60"></video></button>
+<div class="visual"><button class="phone" aria-label="Play PaySplitter demo"><img src="assets/HomePage.html.png" alt="" width="1215" height="2526"></button>
 <div class="chip first"><svg viewBox="0 0 24 24"><path d="M4 3H20V22L16 19L12 22L8 19L4 22Z M8 8H16M8 12H14"/></svg><div><small>Expense added</small>₹1,200.00</div></div>
 <div class="chip second"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12L11 15L16 9"/></svg><div><small>Payment received</small>+ ₹300.00</div></div>
 </div></div></div>
